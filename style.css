@@ -1,0 +1,88 @@
+*{
+    margin: 0; 
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 1500px;
+    height: 1024px;
+    background: #CD5D5D;
+    padding: 38px 192px 224px 224px;
+    flex-wrap: wrap;
+}
+.YOZUV{
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 64px;
+    color: yellow;
+}
+.div{
+    display: flex;
+    text-align: center;
+    width: 1024px;
+    height: 29px;
+}
+.span1{
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 64px;
+    color: white;
+}
+.yozuv2{
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    
+}
+.yozuv3{
+    font-family: Inter;
+    font-weight: 600;
+    font-style: Semi Bold;
+    font-size: 15px;
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-decoration-thickness: 0%;
+    color: blue;
+}
+.div2{
+    width: 1100px;
+    height: 29px;
+    display: flex;
+    justify-content: space-between;
+}
+.div4{
+    width: 300px;
+    height: 150px;
+    background-color: black;
+    text-align: center;
+    padding: 10px 50px;
+}
+.yozuv4{
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    color: white;
+}
+.yozuv5{
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 13px;
+    color: white;
+}
+.div5{
+    width: 210px;
+    height: 50px;
+}
+.megabox1{
+    width: 1100px;
+    height: 500px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
